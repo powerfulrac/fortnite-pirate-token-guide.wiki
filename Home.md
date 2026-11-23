@@ -29,6 +29,22 @@ routes give the most boosted rolls.
 - [Buried Pirate Chest Routes — Crossbones Island](https://github.com/powerfulrac/fortnite-pirate-token-guide/blob/main/docs/chest-routes.md)
 - [Locker Value & Account Worth](https://github.com/powerfulrac/fortnite-pirate-token-guide/blob/main/docs/locker-value.md)
 
+## The same guide in 11 languages
+
+[Português (BR)](https://github.com/powerfulrac/fortnite-pirate-token-guide/blob/main/docs/pt-BR/how-to-get-pirate-token-in-fortnite.md) ·
+[Español](https://github.com/powerfulrac/fortnite-pirate-token-guide/blob/main/docs/es/how-to-get-pirate-token-in-fortnite.md) ·
+[Deutsch](https://github.com/powerfulrac/fortnite-pirate-token-guide/blob/main/docs/de/how-to-get-pirate-token-in-fortnite.md) ·
+[Français](https://github.com/powerfulrac/fortnite-pirate-token-guide/blob/main/docs/fr/how-to-get-pirate-token-in-fortnite.md) ·
+[Italiano](https://github.com/powerfulrac/fortnite-pirate-token-guide/blob/main/docs/it/how-to-get-pirate-token-in-fortnite.md) ·
+[Türkçe](https://github.com/powerfulrac/fortnite-pirate-token-guide/blob/main/docs/tr/how-to-get-pirate-token-in-fortnite.md) ·
+[Polski](https://github.com/powerfulrac/fortnite-pirate-token-guide/blob/main/docs/pl/how-to-get-pirate-token-in-fortnite.md) ·
+[日本語](https://github.com/powerfulrac/fortnite-pirate-token-guide/blob/main/docs/ja/how-to-get-pirate-token-in-fortnite.md) ·
+[한국어](https://github.com/powerfulrac/fortnite-pirate-token-guide/blob/main/docs/ko/how-to-get-pirate-token-in-fortnite.md) ·
+[简体中文](https://github.com/powerfulrac/fortnite-pirate-token-guide/blob/main/docs/zh-CN/how-to-get-pirate-token-in-fortnite.md)
+
+Localized READMEs ([README.es.md](https://github.com/powerfulrac/fortnite-pirate-token-guide/blob/main/README.es.md) and 9 more)
+are linked at the top of the main README.
+
 ---
 
 *Unofficial fan project. Not affiliated with Epic Games. See the
